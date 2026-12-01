@@ -41,9 +41,6 @@
 * **` Sep 26th, 2024`**: SynRS3D has been accepted at NeurIPS D&B Track 2024 as a **Spotlight**!!
 
 ## ✅ To-Do List
-
-- [ ] Release the SynRS3D generation code
-- [ ] Release the building change detection code
 - [x] Release the SynRS3D dataset
 - [x] Release the RS3DAda code
 
@@ -259,6 +256,11 @@ python infer_segmentation.py \
 --output_path path/to/your/output \
 --use_tta
 ```
+
+## 🌍 Generator Code
+
+If you are interested in accessing the SynRS3D generator code, please contact [songjianrs@gmail.com](mailto:songjianrs@gmail.com).
+
 
 ## 📜Reference
 
